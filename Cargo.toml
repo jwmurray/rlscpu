@@ -1,0 +1,9 @@
+[package]
+name = "rlscpu"
+version = "0.1.0"
+edition = "2024"
+description = "CPU information for macOS, in the style of lscpu"
+license = "MIT"
+repository = "https://github.com/jwmurray/rlscpu"
+
+[dependencies]
